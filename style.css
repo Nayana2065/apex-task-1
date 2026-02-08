@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+h1 {
+    color: rgb(0, 0, 139);
+}
+
+p {
+    font-size: 16px;
+}
+
+img {
+    border-radius: 10px;
+    margin: 10px;
+}
+
+button {
+    border-radius: 10px;
+    padding: 10px 20px;
+    background-color: darkblue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
